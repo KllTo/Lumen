@@ -1,0 +1,110 @@
+# Lumenwild
+
+An open-world survival action RPG that runs in the browser, alone or with a partner online. Gather, craft, build a house, keep hunger, thirst and cold at bay, and fight monsters in real time through a full day and night cycle.
+
+![Lumenwild](preview.jpg)
+
+## Put it online with GitHub Pages
+
+1. Create a new repository and set it to **Public**.
+2. Choose **Add file**, then **Upload files**. Drag in every file from this folder, not the folder itself and not the zip. Then choose **Commit changes**.
+3. Open **Settings**, then **Pages**. Under **Branch** pick `main` and `/ (root)`, then choose **Save**.
+4. Wait a minute or two and refresh. The page shows your link: `https://YOUR-NAME.github.io/YOUR-REPOSITORY/`
+
+To update the game later, upload the new files the same way and commit. They replace the old ones.
+
+## Play on a PC
+
+Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the game says it needs WebGL 2.
+
+| Key | Action |
+| --- | --- |
+| W A S D | Move |
+| Shift | Run |
+| Left mouse | Attack, three-hit chain |
+| Right mouse | Weapon art |
+| Space | Dodge |
+| E | Gather, open, use. Hold to chop or mine |
+| R | Lumen Burst when the gauge is full |
+| 1 to 6 | Quick slots |
+| Tab, C, B, M, J | Satchel, craft, build, map, journal |
+| Z, X, V, G | Your four skills |
+| K | Skills, attributes and class |
+| N | Larger corner map, on or off |
+| P | Partner page, in a shared world |
+| T | Torch |
+| Q, F, wheel | Turn and zoom the camera |
+
+A standard gamepad also works. Hold the left shoulder button and press a face button to use a skill.
+
+## Levels, classes and skills
+
+Defeating creatures, gathering, crafting and finishing journal pages all give experience. Each level gives one skill point and one attribute point, up to level 40. Lumen pages, found in ruin chests and carried by the shrine guardians, give an extra skill point each.
+
+Choose a class when you make a hero, or later on the **Skills** page. The first one is free at any level. Changing it later costs 5 lumen shards at the Heartstone, and all your points come back.
+
+| Class | Plays as | Skills |
+| --- | --- | --- |
+| Warden | Front line | Shield Rush, Iron Vow, Stout Heart, Earthbreaker, Counterblow, Unbroken |
+| Strider | Hunter | Split Shot, Vault, Keen Eye, Thorn Snare, Fleetfoot, Arrowstorm |
+| Kindler | Aether mage | Ember Lance, Frost Bloom, Deep Well, Chain Spark, Kindling, Starfall |
+| Mender | Healer | Mending Light, Dawn Ray, Kind Hands, Sanctuary, Quiet Mind, Second Dawn |
+| Wayfarer (no class) | A bit of everything | Handful of Grit, Borrowed Shape, Forager, Waylight, Jack of All Trades, Wanderer's Echo |
+
+Skills open at levels 1, 3, 4, 6, 9 and 12, and each has three ranks. The last one also needs you to have defeated one shrine guardian. Four can be ready at once.
+
+Heroes saved before this update keep their level and get all the points for it.
+
+## The map
+
+Press **M**, or tap the corner map. The whole island is visible from the start; ground you have explored is in full color.
+
+- Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
+- In a shared world your partner is tracked at any distance. If they are not playing, a dashed circle marks where they were last seen.
+- **Large corner map** keeps a bigger map on screen while you play.
+
+## Play together online
+
+Two players share one world, on any mix of PC and phone. Either of you can keep playing while the other is away, and they carry on from there.
+
+1. On the title screen choose **Play together**, then **Start a shared world**.
+2. Copy the invite link from the **Partner** page and send it to your partner. They open it, make a hero, and appear beside you.
+3. Next time, both of you open the game, choose **Play together** and pick the world from the list. Whoever comes first can start alone.
+
+To use the same hero on another device, open the invite link there and pick that hero.
+
+### Set up the online save (once, free)
+
+GitHub Pages hosts the game but cannot store saves, so the shared world needs a small online database. One of you sets it up. It takes about five minutes and needs a Google account, but no payment card.
+
+1. Open [console.firebase.google.com](https://console.firebase.google.com/) and create a project. Keep the free Spark plan.
+2. In the menu choose **Realtime Database**, under **Databases & Storage**, then **Create database**. Pick the location nearest to you and start in **locked mode**.
+3. In the game choose **Play together**, then **Online save**, and press **Copy rules**. In Firebase open the **Rules** tab, replace everything there with the copied rules, and press **Publish**.
+4. In Firebase open the **Data** tab and copy the address at the top. Paste it into **Online save** in the game and press **Test**. The game tells you if a step is missing.
+
+Do this before you start a shared world. The invite link carries the address, so your partner has nothing to set up. A world you started earlier moves online the next time you open it; send your partner the new link after that.
+
+Without the online save you can still play together, but the world is kept only on your two devices. Then you both need to be online at the same time to catch up with each other.
+
+### How the shared save works
+
+- The world saves by itself about every 15 seconds and when you leave.
+- Whoever is playing saves the world. If one of you leaves or loses the connection, the other game takes over at once.
+- If you play without internet while your partner is playing online, their world is kept and you rejoin it with your own hero and items.
+- Buildings, chests, quests and the map are shared. Health, level, gear and loot are your own.
+- Anyone with the invite link can change the world, so only send it to someone you trust.
+
+## Play on a phone
+
+Open the same link. Touch controls appear by themselves.
+
+- **iPhone:** in Safari tap **Share**, then **Add to Home Screen**, and start the game from the new icon for full screen. Do this before you start a journey, because the icon keeps its own save. For a shared world, paste the invite link under **Play together**, **Join with an invite**.
+- **Android:** open the Chrome menu and choose **Add to Home screen** or **Install app**.
+- If it feels slow, open **Settings** in the game and set **Quality** to Low.
+
+## Good to know
+
+- Solo progress saves in the browser you play in. PC and phone keep separate solo saves; a shared world with the online save works on both.
+- After the first visit the game also works offline.
+- The whole game is in `index.html`. There is nothing to install or build.
+- `coop-config.js` is optional. Leave it as it is unless you want to fix the database address for everyone who opens your page.
