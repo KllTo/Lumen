@@ -55,9 +55,32 @@ Skills open at levels 1, 3, 4, 6, 9 and 12, and each has three ranks. The last o
 
 Heroes saved before this update keep their level and get all the points for it.
 
+## The wider world
+
+The island is larger, and there is a world above it and two below. The same spot on the map is the same place on every layer.
+
+| Layer | How to get there |
+|---|---|
+| The Skyreach | Ride a **Wind Well** up. Wind jets throw you between islands. Step off an edge to float back down |
+| The island | Four new lands past the old coast: Amberwood, Stormspire Heights, Painted Canyons, the Tanglewild |
+| The Hollow Deep | Go down a **Sinking Stair** |
+| The Emberroot | Climb down a **Long Drop** from the caves |
+
+The nearest stair and well are marked on the map from the start, about 100 steps from where you wake.
+
+- **Waystones**: touch one, then travel between waystones and the Heartstone from the map.
+- **Sealed vaults**: light all three braziers within 24 seconds. Expect company.
+- **Also**: spring caps, steam vents, warm springs, storm rods, urns and tablets.
+- **Seven new guardians**, one in each new land and layer. Each leaves gear made from it.
+- **Discoveries** in the journal track all of this in any order.
+
+## Gear you can see
+
+There are five slots: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your partner's screen.
+
 ## The map
 
-Press **M**, or tap the corner map. The whole island is visible from the start; ground you have explored is in full color.
+Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep. The shape of the land is visible from the start; ground you have explored is in full color.
 
 - Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
 - In a shared world your partner is tracked at any distance. If they are not playing, a dashed circle marks where they were last seen.
