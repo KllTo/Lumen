@@ -30,6 +30,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
 | Z, X, V, G | Your four skills |
 | K | Skills, attributes and class |
+| O | Outfits |
 | N | Larger corner map, on or off |
 | P | Partner page, in a shared world |
 | T | Torch |
@@ -68,7 +69,7 @@ The island is larger, and there is a world above it and two below. The same spot
 
 The nearest stair and well are marked on the map from the start, about 100 steps from where you wake.
 
-- **Waystones**: touch one, then travel between waystones and the Heartstone from the map.
+- **Waystones**: touch one and it becomes a place you can travel to from the map.
 - **Sealed vaults**: light all three braziers within 24 seconds. Expect company.
 - **Also**: spring caps, steam vents, warm springs, storm rods, urns and tablets.
 - **Seven new guardians**, one in each new land and layer. Each leaves gear made from it.
@@ -78,12 +79,43 @@ The nearest stair and well are marked on the map from the start, about 100 steps
 
 There are five slots: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your partner's screen.
 
+## Outfits
+
+Press **O**, or open the bag and choose **Outfits**. An outfit is worn over your gear and changes how you look. It adds its own bonuses while your gear keeps working underneath. Head, garb and mantle can be mixed, and two or three parts of one outfit give more.
+
+- **Guardian outfits** (12) come whole when the guardian falls. If you beat some before this update, those outfits are already waiting for you.
+- **Hidden outfits** (5) belong to the creatures under restless ground.
+- **Sets** (9) are found piece by piece in chests, each in its own land, and in sealed vaults.
+
+Guardian and hidden outfits can be dyed: pick the main, second and trim color yourself, or use a ready-made palette.
+
+## Creatures and the hour
+
+There are 93 kinds of monster and 4 peaceful animals. Each land and layer has its own, and they change with the time of day. A full day takes 14 minutes and runs all the time.
+
+| Part of the day | Hours | What walks |
+|---|---|---|
+| Dawn | 5:24 to 8:30 | The weakest creatures |
+| Day | 8:30 to 16:30 | Ordinary creatures |
+| Dusk | 16:30 to 19:36 | Stronger ones begin to stir, a little more experience |
+| Night | 19:36 to midnight, 3:30 to 5:24 | Strong creatures, 25% more experience |
+| Dead of night | Midnight to 3:30 | The strongest creature of each land, 50% more experience |
+
+When one part ends, its creatures slip away and others take their place. One that is fighting you stays until it is over. Your first night is a gentle one.
+
+The **Journal** has a **Creatures** page with a picture of each one you have come close to, when and where it walks, how it fights and what it may leave behind.
+
+## Restless ground
+
+A few quiet places hide traps. Each has three, and they move every three days. Walk slowly and watch for a faint glint in the soil, or step on one on purpose: it wakes one of five secret bosses. Their strength follows your level. Each keeps an item found nowhere else, along with its outfit and a piece of a set. Walk away and it sinks back. Places you have walked into are marked on the map.
+
 ## The map
 
 Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep. The shape of the land is visible from the start; ground you have explored is in full color.
 
 - Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
 - In a shared world your partner is tracked at any distance. If they are not playing, a dashed circle marks where they were last seen.
+- **Travel** from anywhere: tap a mark or pick from the list, then **Travel here**. You can go to the Heartstone, your home, your partner, waystones you touched, and stairs, wells and guardian lairs you have found. It is closed while something is hunting you, and rests for 20 seconds after each trip. At a waystone or the Heartstone there is no wait.
 - **Large corner map** keeps a bigger map on screen while you play.
 
 ## Play together online
