@@ -1,14 +1,14 @@
 {
-  "name": "Lumenwild",
-  "short_name": "Lumenwild",
-  "description": "An open-world survival action RPG with crafting, building and monster hunting.",
+  "name": "Moonlit Caravan",
+  "short_name": "Moonlit Caravan",
+  "description": "An open-world survival action RPG with crafting, building, pets and monster hunting.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "display_override": ["fullscreen", "standalone"],
   "orientation": "any",
-  "background_color": "#14191b",
+  "background_color": "#cfcfc7",
   "theme_color": "#14191b",
   "categories": ["games"],
   "icons": [

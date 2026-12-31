@@ -1,9 +1,9 @@
-/* Lumenwild offline support. Always asks the network first, so a new upload shows up straight away;
+/* Moonlit Caravan offline support. Always asks the network first, so a new upload shows up straight away;
    the saved copy is only used when there is no connection. */
-const CACHE = 'lumenwild-offline';
-const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const CACHE = 'moonlit-caravan-offline';
+const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './art-sky.jpg', './art-moon.webp', './art-far.webp', './art-caravan.webp', './art-guide.webp', './art-birds.webp'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => c.add(new Request(f, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
+self.addEventListener('activate', e => e.waitUntil(caches.delete('lumenwild-offline').then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url); if (r.method !== 'GET') return;
   const font = /^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname), own = r.url.startsWith(self.registration.scope); if (!font && !own) return;
