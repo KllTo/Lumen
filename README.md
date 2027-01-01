@@ -162,6 +162,33 @@ The nearest stair and well are marked on the map from the start, about 100 steps
 - **Ring** the bell of a silent chapel. Three waves answer, and the reward is left on the altar.
 - Old pillars and walls fall to skills, and can land on someone.
 
+## Music
+
+Every land and every layer has its own piece, written for this game: 22 in all. **Settings** shows the name of the one that is playing and sets how loud it is.
+
+| Where | Piece |
+| --- | --- |
+| Meadow, forest, snow, desert, ash, fen | Greenreach Road, Under Hollow Pines, Rimewall, Sunscar Sands, Cinder Expanse, Mirefen Lanterns |
+| Amber woods, storm steppe, canyon, jungle | Amber Harvest, The Storm Steppe, Red Canyon, The Tanglewild |
+| Caves, the deep, the sky | The Hollow Deep, Emberroot, The Skyreach |
+| Sea, reef, abyss, trench | Over the Pale Sea, Shelf of Light, The Abyssal Plain, Where the Trench Burns |
+| Title, home by the fire, the Withering, guardians on land and at sea | Moonlit Caravan, Hearth, The Withering, Guardian, What the Deep Keeps |
+
+- At night a piece slows down and thins out. In a fight the same land turns to drums and horns, and calms down when it is over.
+- Each land also has its own birds, insects, wind and distant sounds, by day and by night.
+
+## A land that answers
+
+- **Ground**: you, your friends, pets and creatures leave tracks in snow, sand, ash and mud. Grass is pushed aside and bends down where somebody walked. Wet feet leave wet prints.
+- **Rain** soaks stone, wood and leaves, and makes puddles that show the sky. They dry when the sun is back. Snow settles on trees, rocks and roofs.
+- **Fire** melts snow and blackens grass, a campfire too. **Ice** leaves frost on the ground.
+- **Wind** runs over the grass in waves, shakes the trees and carries leaves, sand or snow with it.
+- **Blows** throw wood chips, sparks and splinters. A tree drops leaves, snow or rain when you strike it.
+- **Water** makes rings around whoever wades in it, and under the rain.
+- Moss, sand, snow, ash or dust gathers on things, each in its own land. Hot air shimmers, and breath shows in the cold.
+
+All of this is made smaller or left out on **Low** quality and on phones, so the game stays smooth.
+
 ## Building upward
 
 Open the build menu with **B**, or the house button on a phone. Walls and posts carry a floor, and that floor is the ground of the next storey, up to seven in all.
@@ -438,5 +465,6 @@ Solo progress stays in the browser it was made in. To carry on somewhere else, f
 - Solo progress saves in the browser you play in. PC and phone keep separate solo saves; see **Move a save to another device**.
 - If your device is set to show fewer animations (in Windows: Settings, Accessibility, Visual effects), the menu picture stands still.
 - After the first visit the game also works offline.
+- If the graphics card is reset while you play, for example on a phone that runs short of memory, the picture comes back by itself and nothing is lost.
 - The whole game is in `index.html`; the `art-` files are the menu picture. There is nothing to install or build.
 - `coop-config.js` is optional. Leave it as it is unless you want to fix the database address for everyone who opens your page.
