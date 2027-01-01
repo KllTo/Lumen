@@ -1,6 +1,6 @@
 # Moonlit Caravan
 
-An open-world survival action RPG that runs in the browser, alone or with a partner online. Gather, craft, build a house, keep hunger, thirst and cold at bay, and fight monsters in real time through a full day and night cycle.
+An open-world survival action RPG that runs in the browser, alone or with up to four friends online. Gather, craft, build a house, keep hunger, thirst and cold at bay, and fight monsters in real time through a full day and night cycle.
 
 ![Moonlit Caravan](preview.jpg)
 
@@ -17,7 +17,7 @@ To update the game later, upload the new files the same way and commit. They rep
 
 ## Language
 
-The game is in English and Vietnamese (Tiếng Việt). It starts in the language of your browser. Change it on the title screen or under **Settings**, also while playing. Two players can each use their own language.
+The game is in English and Vietnamese (Tiếng Việt). It starts in the language of your browser. Change it on the title screen or under **Settings**, also while playing. Each player can use their own language.
 
 ## Play on a PC
 
@@ -35,6 +35,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | R | Lumen Burst when the gauge is full |
 | 1 to 6 | Quick slots |
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
+| Page Up, Page Down | While building: the storey above or below |
 | Z, X, V, G | Your four skills |
 | ` (left of 1) | Swap to your other four skills |
 | K | Skills, attributes and class |
@@ -43,7 +44,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | U | Your companion's strong skill |
 | L | Pets |
 | N | Larger corner map, on or off |
-| P | Partner page, in a shared world |
+| P | Friends page, in a shared world |
 | T | Torch |
 | Q, F, wheel | Turn and zoom the camera |
 
@@ -108,7 +109,7 @@ Heroes saved before this update keep their level and skills and get a few extra 
 
 ## Weapons that change
 
-Every weapon can be upgraded to **+12** on the **Forge** page. At four milestones it takes a new shape, each darker than the last, and a new power. You see it in the hero's hand, in the satchel and on your partner.
+Every weapon can be upgraded to **+12** on the **Forge** page. At four milestones it takes a new shape, each darker than the last, and a new power. You see it in the hero's hand, in the satchel and on the other players.
 
 | Level | Shape | Power |
 | --- | --- | --- |
@@ -161,6 +162,18 @@ The nearest stair and well are marked on the map from the start, about 100 steps
 - **Ring** the bell of a silent chapel. Three waves answer, and the reward is left on the altar.
 - Old pillars and walls fall to skills, and can land on someone.
 
+## Building upward
+
+Open the build menu with **B**, or the house button on a phone. Walls and posts carry a floor, and that floor is the ground of the next storey, up to seven in all.
+
+- **Floors** over walls and posts become the next storey. A wall or post carries up to three squares around it, so rooms can be wide.
+- **Stairs** stack: three steps climb one storey. Place one after the other and each goes one higher. Turn wherever you like, and start the next flight on the floor above.
+- **Wood post** and **stone pillar** hold a floor without closing the room. Walls, doors, windows, furniture, beds and roofs work on every storey.
+- The storey is chosen for you from where you stand and point. The arrows in the build bar, or **Page Up** and **Page Down**, choose it by hand.
+- Inside, the storeys above you are hidden so you can see the room.
+- A piece that carries something cannot be taken down first. If creatures break it, what it carried comes down.
+- Creatures and hunters use your stairs. Close the door.
+
 ## The Withering
 
 On every seventh day, at 17:00, the world falls apart. A wave of darkness runs out from one spot and the color drains from every map: grass dries out, trees lose their leaves or stand bare and black, ruins lean, roots break through the ground, ash falls and the sky closes. It gets worse each day until somebody stops it.
@@ -185,7 +198,7 @@ Where the wave began, the ground has broken open. Press **M**: the Wound pulses 
 
 Each also gives its outfit, which can be dyed, and **seeds of dawn**. Three seeds make a **Dawn charm**: withered land turns green where you walk, and everything hurts you a third less while the Withering lasts. One seed builds a **Dawn lantern**, which keeps the land around it alive.
 
-What you have built is never harmed, and the Wound never opens near it. Under **Settings**, choose how often the Withering comes: every 3, 7 or 14 days, or never. In a shared world it comes for both of you, and the broken hearts count for both.
+What you have built is never harmed, and the Wound never opens near it. Under **Settings**, choose how often the Withering comes: every 3, 7 or 14 days, or never. In a shared world it comes for everyone, and the broken hearts count for all.
 
 ## The ocean
 
@@ -238,7 +251,7 @@ Pets come along under water. Of the mounts only the Cloud Manta does; it is the 
 
 ## Gear you can see
 
-The bag has no slot limit, and neither do storage chests. There are five places to wear things: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your partner's screen.
+The bag has no slot limit, and neither do storage chests. There are five places to wear things: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your friends' screens.
 
 ## Pets
 
@@ -248,12 +261,12 @@ Fourteen animals live in the world, each at one spot in its own land. Press **L*
 
 | Companion | Lives in | Level | Helps with | Strong skill |
 | --- | --- | --- | --- | --- |
-| Bloomling | Greenreach | 1 | Heals you when you are hurt | Large heal for you and your partner |
+| Bloomling | Greenreach | 1 | Heals you when you are hurt | Large heal for you and your friends |
 | Lantern Moth | Hollowpine Wood | 3 | Gives back aether, lights the night | Puts creatures to sleep, fills aether |
 | Ember Fox | Amberwood | 6 | Burning bites | Runs through five creatures |
 | Frost Owl | Rimewall | 8 | Ice that slows | Freezes everything around you |
 | Ore Mole | The Hollow Deep | 9 | Digs up ore, fetches drops | Breaks the ground and stuns |
-| Shellback | The Tanglewild | 10 | Small shield in a fight | Strong shield for both of you |
+| Shellback | The Tanglewild | 10 | Small shield in a fight | Strong shield for you and your friends |
 | Spark Ferret | Stormspire Heights | 12 | Lightning, faster walking | Lightning through seven creatures |
 | Dawnwing | The Skyreach | 16 | Light that heals a little, saves you from falling every eight minutes | Great heal and less damage taken |
 
@@ -280,9 +293,9 @@ Press **O**, or open the bag and choose **Outfits**. An outfit is worn over your
 
 - **Guardian outfits** (18) come whole when the guardian falls. If you beat some before this update, those outfits are already waiting for you.
 - **Hidden outfits** (5) belong to the creatures under restless ground.
-- **Sets** (11) are found piece by piece in chests, each in its own land, and in sealed vaults.
+- **Sets** (12) are found piece by piece in chests, each in its own land, and in sealed vaults. Night hunters carry the last one.
 
-Guardian and hidden outfits can be dyed: pick the main, second and trim color yourself, or use a ready-made palette.
+Guardian, hidden and Night Hunter outfits can be dyed: pick the main, second and trim color yourself, or use a ready-made palette.
 
 ## Creatures and the hour
 
@@ -300,6 +313,38 @@ When one part ends, its creatures slip away and others take their place. One tha
 
 The **Journal** has a **Creatures** page with a picture of each one you have come close to, when and where it walks, how it fights and what it may leave behind.
 
+## Whose ground it is
+
+Every creature belongs to a clan, and the land is divided into grounds about sixty steps wide. Each ground is held by one clan for that part of the day.
+
+| Clan | Who belongs to it |
+| --- | --- |
+| The Pack | Wolves, boars, jackals, cats, apes and other beasts |
+| The Unburied | Bonewalkers, wisps, drowned and lost people |
+| The Overgrowth | Gloops, mushrooms, walking trees, toads |
+| The Standing Stones | Golems, idols, sentries, stone crabs |
+| The Swarm | Spiders, scorpions, beetles, snakes, moths |
+| The High Wings | Birds, drakes, eels of the air |
+| The Cold Fins, the Shellbacks, the Pale Drift | The three clans of the sea |
+
+- A colored mark under the corner map shows whose ground you are on. **Clan grounds** on the map page shows them all; it can be switched off.
+- When creatures of two clans meet, they fight. Both call the others of their clan nearby, and a few more come from further away.
+- **A player close by always comes first.** They let go of each other and turn on you, and go back to it once you are gone.
+- Now and then a small group crosses into the ground next door. A clan that wins four fights there keeps that ground until the next day.
+- Creatures give up a chase that leads too far out of their own ground. Several on one target come from different sides, a wounded one calls for help, and quick ones sometimes hop aside.
+- Creatures killed by others leave about half of what they usually carry. You get no experience for them unless you did a good part of the work.
+
+## Night hunters
+
+From the second night on, between 19:36 and dawn, someone with your own skills may come looking for you. Night hunters are led by the game but built like a player: a class, a level close to yours, a weapon, and the same class skills, evolutions included. They keep their distance or close in, dodge, drink potions, and use what suits the moment. Their name, class and level are written above them.
+
+- They come only in **dangerous places**: near lairs, camps and trapped ground, at the Wound, in the sky and the caves, and far from the Heartstone. Never close to the Heartstone or your own house, and never at sea.
+- One comes at first, two at once from level 13, three from level 26, and one more on an Umbral night. They are gone at dawn.
+- They fight creatures too, and creatures fight them.
+- They leave experience, night shards, lumen, sometimes a potion or a lumen page, and pieces of the **Night Hunter** outfit, which you can dye.
+- In a shared world everyone nearby sees the same hunter and can fight it together.
+- **Settings** has a switch: Off, On or Fierce. Each player chooses for their own game.
+
 ## Restless ground
 
 A few quiet places hide traps. Each has three, and they move every three days. Walk slowly and watch for a faint glint in the soil, or step on one on purpose: it wakes one of five secret bosses. Their strength follows your level. Each keeps an item found nowhere else, along with its outfit and a piece of a set. Walk away and it sinks back. Places you have walked into are marked on the map.
@@ -309,8 +354,8 @@ A few quiet places hide traps. Each has three, and they move every three days. W
 Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep, and three for the ocean. The shape of the land is visible from the start; ground you have explored is in full color.
 
 - Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
-- In a shared world your partner is tracked at any distance. If they are not playing, a dashed circle marks where they were last seen.
-- **Travel** from anywhere: tap a mark or pick from the list, then **Travel here**. You can go to the Heartstone, your home, your partner, waystones you touched, and stairs, wells and guardian lairs you have found. It is closed while something is hunting you, and rests for 20 seconds after each trip. At a waystone or the Heartstone there is no wait.
+- In a shared world your friends are tracked at any distance, each in their own color. If one is not playing, a dashed circle marks where they were last seen.
+- **Travel** from anywhere: tap a mark or pick from the list, then **Travel here**. You can go to the Heartstone, your home, a friend, waystones you touched, and stairs, wells and guardian lairs you have found. It is closed while something is hunting you, and rests for 20 seconds after each trip. At a waystone or the Heartstone there is no wait.
 - **Bosses** lists every boss with its place, a suggested level and one tip. The one to try next is on top. Secret bosses show the nearest restless ground that is still awake.
 - **Places** explains step by step how to reach the sky, the caves, the deepest layer, the ocean and each land of the island, and leads to the nearest ruin of each kind.
 - **Guide me** puts an arrow on screen that leads you there: around cliffs, lava and deep water on the island, along the bridges and wind jets in the sky, through the passages below. Close it with the x next to the arrow.
@@ -318,11 +363,20 @@ Press **M**, or tap the corner map. It has one page each for the sky, the island
 
 ## Play together online
 
-Two players share one world, on any mix of PC and phone. Either of you can keep playing while the other is away, and they carry on from there.
+Up to five players share one world, on any mix of PC and phone. Any of you can keep playing while the others are away, and they carry on from there.
 
 1. On the title screen choose **Play together**, then **Start a shared world**.
-2. Copy the invite link from the **Partner** page and send it to your partner. They open it, make a hero, and appear beside you.
-3. Next time, both of you open the game, choose **Play together** and pick the world from the list. Whoever comes first can start alone.
+2. Copy the invite link from the **Friends** page and send it to up to four friends. They open it, make a hero, and appear beside you.
+3. Next time, everyone opens the game, chooses **Play together** and picks the world from the list. Whoever comes first can start alone.
+
+The health of the others is shown under your own, and their names are in the same color on the map. The **Friends** page shows who is here and how long messages take to reach them. With more players close together, guardians have more health and more creatures come. To skip the night, everyone goes to bed.
+
+### What happens when a connection is bad
+
+- One game keeps the room for the others. If that player leaves, the next one takes over right away. If their game crashes or their internet stops, the others notice after about seven seconds and meet again by themselves, usually within 20 seconds. Everybody can keep playing meanwhile.
+- Somebody who loses the connection is shown as **Reconnecting** and keeps their place. What they built in that time is added when they are back.
+- On a slow connection the game sends less, and first what is close to you.
+- Best results: the player with the steadiest internet, ideally on a PC, opens the world first.
 
 To use the same hero on another device, open the invite link there and pick that hero.
 
@@ -330,9 +384,10 @@ To use the same hero on another device, open the invite link there and pick that
 
 The game now says what is wrong. The usual reasons:
 
-- **No answer from your partner.** On your first visit your partner must have the world open, with the game in front. A phone puts pages to sleep when it is locked or another app is open. Both of you should reload the page once after a new version was uploaded.
-- **One of your networks does not let the two games connect.** Some mobile networks, offices and schools do this. Try another network, or set up the online save below. It works on any network.
-- **The meeting service cannot be reached.** Without the online save, the two games find each other through the free public PeerJS server. A VPN or an ad blocker can block it.
+- **No answer from your friends.** On your first visit one of them must have the world open, with the game in front. A phone puts pages to sleep when it is locked or another app is open. Everyone should reload the page once after a new version was uploaded.
+- **Five players are already in this world.** It opens again when one of them leaves.
+- **One of your networks does not let the games connect.** Some mobile networks, offices and schools do this. Try another network, or set up the online save below. It works on any network.
+- **The meeting service cannot be reached.** Without the online save, the games find each other through the free public PeerJS server. A VPN or an ad blocker can block it.
 
 ### Set up the online save (once, free)
 
@@ -343,15 +398,15 @@ GitHub Pages hosts the game but cannot store saves, so the shared world needs a 
 3. In the game choose **Play together**, then **Online save**, and press **Copy rules**. In Firebase open the **Rules** tab, replace everything there with the copied rules, and press **Publish**.
 4. In Firebase open the **Data** tab and copy the address at the top. Paste it into **Online save** in the game and press **Test**. The game tells you if a step is missing.
 
-Do this before you start a shared world. The invite link carries the address, so your partner has nothing to set up. A world you started earlier moves online the next time you open it; send your partner the new link after that.
+Do this before you start a shared world. The invite link carries the address, so your friends have nothing to set up. A world you started earlier moves online the next time you open it; send your friends the new link after that.
 
-Without the online save you can still play together, but the world is kept only on your two devices. Then you both need to be online at the same time to catch up with each other.
+Without the online save you can still play together, but the world is kept only on your own devices. Then you need to be online at the same time to catch up with each other.
 
 ### How the shared save works
 
 - The world saves by itself about every 15 seconds and when you leave.
-- Whoever is playing saves the world. If one of you leaves or loses the connection, the other game takes over at once.
-- If you play without internet while your partner is playing online, their world is kept and you rejoin it with your own hero and items.
+- One game saves the world for everyone. If that player leaves or loses the connection, another game takes over.
+- If you play without internet while the others are playing online, their world is kept and you rejoin it with your own hero and items.
 - Buildings, chests, quests and the map are shared. Health, level, gear and loot are your own.
 - Anyone with the invite link can change the world, so only send it to someone you trust.
 
@@ -363,9 +418,24 @@ Open the same link. Touch controls appear by themselves.
 - **Android:** open the Chrome menu and choose **Add to Home screen** or **Install app**.
 - If it feels slow, open **Settings** in the game and set **Quality** to Low.
 
+## Move a save to another device
+
+Solo progress stays in the browser it was made in. To carry on somewhere else, for example on your phone:
+
+1. On the first device open **Settings** and press **Save to a file**, or choose **Move a save** on the title screen. A computer downloads a small text file; a phone offers its share menu.
+2. Send that file to yourself: mail, chat, cloud drive or cable.
+3. On the other device open the game, choose **Move a save**, then **Open a save file**, and pick the file.
+
+**Copy as text** does the same without a file: copy on one device, paste on the other.
+
+- Both devices need the same version of the game.
+- If the other device already has a journey, the game tells you what will be replaced and keeps it, so you can bring it back.
+- Afterwards each device saves on its own. Move the save again when you change back.
+- To use several devices without moving files, start a shared world with the online save and bring your solo world along. Open the invite link on each device and choose the same hero.
+
 ## Good to know
 
-- Solo progress saves in the browser you play in. PC and phone keep separate solo saves; a shared world with the online save works on both.
+- Solo progress saves in the browser you play in. PC and phone keep separate solo saves; see **Move a save to another device**.
 - If your device is set to show fewer animations (in Windows: Settings, Accessibility, Visual effects), the menu picture stands still.
 - After the first visit the game also works offline.
 - The whole game is in `index.html`; the `art-` files are the menu picture. There is nothing to install or build.
