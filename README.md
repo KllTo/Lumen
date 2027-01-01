@@ -29,7 +29,8 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | Shift | Run |
 | Left mouse | Attack, three-hit chain |
 | Right mouse | Weapon art |
-| Space | Dodge |
+| Space | Dodge. Under water: swim up |
+| C under water | Swim down. Shift and Space or Shift and C are faster |
 | E | Gather, open, use. Hold to chop or mine |
 | R | Lumen Burst when the gauge is full |
 | 1 to 6 | Quick slots |
@@ -64,7 +65,7 @@ Choose a class when you make a hero, or later on the **Skills** page. The first 
 
 Every class has a tree of 24 skills, 120 in all. Most have five levels.
 
-- **Level 1 to 5**: each level hits harder. From level 3 a skill also changes the land around it, and at level 5 it takes its full form, larger and with something new.
+- **Level 1 to 5**: each level hits harder. Every skill acts on the land around it from the first level, much more from level 3, and at level 5 it takes its full form, larger and with something new.
 - **Evolution**: at level 15, with eight skill levels learned, choose one of two paths. It brings a new look, new strength, three skill points and six more skills. At level 28 you can master the path.
 - **Great spirits**: each path can call one giant spirit that fights for you with its own moves and a finishing blow.
 - **Eight skills ready**: four on the keys and four more behind the swap key or button.
@@ -83,24 +84,47 @@ Every class has a tree of 24 skills, 120 in all. Most have five levels.
 | Wildwalker | Mossmane | Stampede, Wild Heart, Kinship, The Great Hunt, Beast Sage's Peace |
 | Stargazer | Astrael | Small Gravity, Seven Needles, Written Above, Nightfall, Far from Home |
 
-What skills do to the world from level 3:
+### Skills and the land
 
-| Element | Effect |
-| --- | --- |
-| Fire | Burns grass and trees, and the ground keeps burning. Water and rain put it out |
-| Frost | Freezes water into a bridge you can walk on. Frozen creatures shatter |
-| Lightning | Jumps between everything wet, much stronger in rain |
-| Stone, stars | Break boulders and ore and leave you what was inside |
-| Water, growth, light | Put out fires, water crops, bring burnt ground back |
-| Wind, steel, beasts | Fan fires, clear poison clouds, cut grass and trees |
+| Element | From level 1 | From level 3 |
+| --- | --- | --- |
+| Fire | Sets grass and a tree alight | Fire climbs the trees and jumps from one to the next. Black trunks are left, and they break and fall |
+| Frost | Puts out fires, frosts the ground | Freezes water into a bridge, locks trees in ice. At level 5 they shatter |
+| Lightning | Sets a dry tree alight, jumps between everything wet | Splits trees down the trunk |
+| Stone | Cracks the ground, breaks a boulder | The ground caves in. Whoever stands there goes down with it |
+| Stars | Cracks the ground, draws in loose things | Leaves a crater and tears trees out by the roots |
+| Wind | Shakes trees, fans fires | Snaps trees in the middle, at level 5 tears them out by the roots |
+| Steel, beasts | Cuts or knocks down a tree | Brings down several trees, old walls and pillars |
+| Water | Puts out fires, waters crops | Washes trees over, fills barrels |
+| Growth, light | Makes burnt ground green again, regrows trees | Closes collapsed ground, raises fallen trees |
+
+- A falling tree hurts what it lands on, and can take the next tree with it. It leaves wood behind.
+- Collapsed ground slows creatures and hurts them as they fall. It fills up again after a minute or so.
+- The ground never collapses under buildings, shrines, docks or the ways between maps.
 
 Your own buildings are never harmed. Guardians grow a little stronger as you pass level 10.
 
 Heroes saved before this update keep their level and skills and get a few extra points (one for every three levels).
 
+## Weapons that change
+
+Every weapon can be upgraded to **+12** on the **Forge** page. At four milestones it takes a new shape, each darker than the last, and a new power. You see it in the hero's hand, in the satchel and on your partner.
+
+| Level | Shape | Power |
+| --- | --- | --- |
+| +3 | Honed | Critical chance up 5% |
+| +6 | Barbed | Wounds keep bleeding for three seconds |
+| +9 | Dread | Every kill gives back health and aether |
+| +12 | Nightbound | Every third attack sends out a wave of night that fells trees |
+
+- **Where**: at a **Grim anvil** you build yourself (Build, Camp: 10 stone, 4 copper bars, 4 coal), or at a **Cold forge** in the world. The map leads you to the nearest one under **Places**.
+- **What it takes**: bars of the metal the weapon is made of, grave iron, lumen shards from +4, and night shards at each milestone. An upgrade never fails.
+- **Grave iron** lies in ruins, in chests, and on bonewalkers and golems. **Night shards** come from guardians, secret bosses, sealed vaults, the strongest creatures of the night, and the bell of a silent chapel.
+- The level belongs to the hero, one for each kind of weapon. Dropping a weapon does not lose it.
+
 ## The wider world
 
-The island is larger, and there is a world above it and two below. The same spot on the map is the same place on every layer.
+The island is larger, and there is a world above it, two below, and an ocean with three maps of its own. On the sky, the island and the two cave layers, the same spot on the map is the same place.
 
 | Layer | How to get there |
 |---|---|
@@ -108,6 +132,9 @@ The island is larger, and there is a world above it and two below. The same spot
 | The island | Four new lands past the old coast: Amberwood, Stormspire Heights, Painted Canyons, the Tanglewild |
 | The Hollow Deep | Go down a **Sinking Stair** |
 | The Emberroot | Climb down a **Long Drop** from the caves |
+| The Moonwake, the open sea | Set sail from a **dock** on the coast, ride a **Sky Spill** down from the sky, or step through a **Tide Gate** in the caves |
+| The Sunken Shelf, under the sea | Press **E** in your boat to dive |
+| The Lightless Trench, the sea floor | Swim into a **Great Hole** on the shelf, wearing a deepwalker suit |
 
 The nearest stair and well are marked on the map from the start, about 100 steps from where you wake.
 
@@ -116,6 +143,98 @@ The nearest stair and well are marked on the map from the start, about 100 steps
 - **Also**: spring caps, steam vents, warm springs, storm rods, urns and tablets.
 - **Seven new guardians**, one in each new land and layer. Each leaves gear made from it.
 - **Discoveries** in the journal track all of this in any order.
+
+### Ruins
+
+71 abandoned places stand across the maps, in every world.
+
+| Where | What |
+| --- | --- |
+| The island | Abandoned hamlets, fallen keeps, silent chapels, watchtowers, dry aqueducts, graveyards, dead mills, fallen giants, cold forges, lost caravans, stone circles, old quarries |
+| The Skyreach | Broken orreries |
+| The caves | Abandoned mines in the Hollow Deep, dead foundries in the Emberroot |
+| The Sunken Shelf | Drowned arcades |
+
+- **Search** houses, wagons, tombs, mills, crates and mine carts. They can be searched again after four days.
+- **Climb** a watchtower to uncover the land around it and every place on it.
+- **Touch** the moonstone in a stone circle for stronger blows. At night it lasts twice as long.
+- **Ring** the bell of a silent chapel. Three waves answer, and the reward is left on the altar.
+- Old pillars and walls fall to skills, and can land on someone.
+
+## The Withering
+
+On every seventh day, at 17:00, the world falls apart. A wave of darkness runs out from one spot and the color drains from every map: grass dries out, trees lose their leaves or stand bare and black, ruins lean, roots break through the ground, ash falls and the sky closes. It gets worse each day until somebody stops it.
+
+- **Before it comes**: the line under the clock counts down the last three days, and the birds leave on the morning itself.
+- **While it lasts**: the creatures of the night walk by day, and two in five of them are withered: tougher, and sometimes carrying a night shard. Crops stand still.
+- **Safe ground**: the Heartstone, campfires, dawn lanterns and trees of first light keep their circle of color. Crops inside keep growing.
+
+### The Wound
+
+Where the wave began, the ground has broken open. Press **M**: the Wound pulses red on the map, and **Places** and **Bosses** both lead you there.
+
+1. Break the **three withered hearts** around it. They strike back with rings and seeking lights, and call for help when they are hurt.
+2. The lord of the Wound climbs out. Its strength follows your level.
+3. Beat it. The color comes back in one great wave, flowers open, a tree of first light grows where the Wound was, and crops grow twice as fast until the next day.
+
+| Lord | When | Leaves behind |
+| --- | --- | --- |
+| Vael, the Withered King | The first Wound, then every third | The uncrowned (sword), Crown of thorns and ash |
+| Mother Gall, the Root of Rot | The second, then every third | Gallwood bow, Mantle of roots |
+| Nihl, the Eyeless Sun | The third, then every third | Socket of the sun (staff), Blind halo |
+
+Each also gives its outfit, which can be dyed, and **seeds of dawn**. Three seeds make a **Dawn charm**: withered land turns green where you walk, and everything hurts you a third less while the Withering lasts. One seed builds a **Dawn lantern**, which keeps the land around it alive.
+
+What you have built is never harmed, and the Wound never opens near it. Under **Settings**, choose how often the Withering comes: every 3, 7 or 14 days, or never. In a shared world it comes for both of you, and the broken hearts count for both.
+
+## The ocean
+
+One dock, **River Landing**, is a short walk from where you wake. A boat waits there, and you always have it when you are at sea.
+
+**On the surface** you row between islets, past a walking lighthouse and its light. Press **E** to dive, or the hand button on a phone.
+
+**Under water** you swim freely in every direction. **Space** takes you up and **C** takes you down; on a phone two round buttons do the same, on a gamepad push the right stick up or down. Keep swimming up at the top of the shelf to climb back into your boat.
+
+- **Air** is shown with your health. It lasts 45 seconds at first. Refill it at columns of bubbles, at an air bell you built, or with an air bulb from your bag.
+- **Depth** is next to it, with the depth your suit can stand. Deeper than that, the water hurts you.
+- Aim is level, and your hero drifts to the depth of whatever you fight. Swim over or under a heavy blow to avoid it.
+- You can build on the sea floor. Fire does not burn there; use a pearl lamp for light.
+
+| Map | Parts | Creatures |
+| --- | --- | --- |
+| The Moonwake | Open sea and islets | 6 |
+| The Sunken Shelf | Lantern Reef, The Long Kelp, the drowned town of Old Merrow | 16 |
+| The Lightless Trench | The Lightless Floor, Smoker Fields | 10 |
+
+### Diving gear
+
+All of it is on the **Diving** page when you craft.
+
+| Step | Make | What it does |
+| --- | --- | --- |
+| 1, from the island | Reed breather | 80 seconds of air |
+| 2, from the reef and kelp | Air bladder, sea hide suit | 110 seconds of air, down to 80 m, keeps you warm |
+| 3, from wrecks | Brass diving helmet, twin brass tanks | 250 seconds of air |
+| 4, from Old Merrow | Deepwalker suit | Opens the trench |
+| 5, from the trench | Lantern helmet, brimstone breather, abyss plate | A lamp on your brow, almost seven minutes of air, any depth |
+| Extras | Pearlscale suit, manta mantle, moon pearl, sailfish charm | Faster swimming, more air |
+
+There are also seven new weapons to make, among them a harpoon, a harpoon bow and a trident. The bosses leave four more.
+
+### Sea bosses
+
+| Boss | Where | Suggested level |
+| --- | --- | --- |
+| Old Beacon, the Walking Light | The largest islet of the Moonwake | 17 |
+| Serrat, the Painted Duelist | Lantern Reef | 18 |
+| Yssel, the Green Undertow | The Long Kelp | 20 |
+| The Bellkeeper of Merrow | Old Merrow | 22 |
+| Lun, the Drifting Moon | The Lightless Floor | 25 |
+| Ommet, King of the Smokers | Smoker Fields | 28 |
+
+Each leaves an item and an outfit. Look too for wrecks, great clams, sunken vaults, tablets and waystones.
+
+Pets come along under water. Of the mounts only the Cloud Manta does; it is the fastest way to travel down there.
 
 ## Gear you can see
 
@@ -159,15 +278,15 @@ Start from one of twelve ready-made looks, press **Surprise me**, or put a hero 
 
 Press **O**, or open the bag and choose **Outfits**. An outfit is worn over your gear and changes how you look. It adds its own bonuses while your gear keeps working underneath. Head, garb and mantle can be mixed, and two or three parts of one outfit give more.
 
-- **Guardian outfits** (12) come whole when the guardian falls. If you beat some before this update, those outfits are already waiting for you.
+- **Guardian outfits** (18) come whole when the guardian falls. If you beat some before this update, those outfits are already waiting for you.
 - **Hidden outfits** (5) belong to the creatures under restless ground.
-- **Sets** (9) are found piece by piece in chests, each in its own land, and in sealed vaults.
+- **Sets** (11) are found piece by piece in chests, each in its own land, and in sealed vaults.
 
 Guardian and hidden outfits can be dyed: pick the main, second and trim color yourself, or use a ready-made palette.
 
 ## Creatures and the hour
 
-There are 93 kinds of monster and 4 peaceful animals. Each land and layer has its own, and they change with the time of day. A full day takes 14 minutes and runs all the time.
+There are 125 kinds of monster and 4 peaceful animals. Each land and layer has its own, and they change with the time of day. A full day takes 14 minutes and runs all the time.
 
 | Part of the day | Hours | What walks |
 |---|---|---|
@@ -187,13 +306,13 @@ A few quiet places hide traps. Each has three, and they move every three days. W
 
 ## The map
 
-Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep. The shape of the land is visible from the start; ground you have explored is in full color.
+Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep, and three for the ocean. The shape of the land is visible from the start; ground you have explored is in full color.
 
 - Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
 - In a shared world your partner is tracked at any distance. If they are not playing, a dashed circle marks where they were last seen.
 - **Travel** from anywhere: tap a mark or pick from the list, then **Travel here**. You can go to the Heartstone, your home, your partner, waystones you touched, and stairs, wells and guardian lairs you have found. It is closed while something is hunting you, and rests for 20 seconds after each trip. At a waystone or the Heartstone there is no wait.
 - **Bosses** lists every boss with its place, a suggested level and one tip. The one to try next is on top. Secret bosses show the nearest restless ground that is still awake.
-- **Other maps** explains step by step how to reach the sky, the caves, the deepest layer and each land of the island.
+- **Places** explains step by step how to reach the sky, the caves, the deepest layer, the ocean and each land of the island, and leads to the nearest ruin of each kind.
 - **Guide me** puts an arrow on screen that leads you there: around cliffs, lava and deep water on the island, along the bridges and wind jets in the sky, through the passages below. Close it with the x next to the arrow.
 - **Large corner map** keeps a bigger map on screen while you play.
 
