@@ -35,6 +35,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | 1 to 6 | Quick slots |
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
 | Z, X, V, G | Your four skills |
+| ` (left of 1) | Swap to your other four skills |
 | K | Skills, attributes and class |
 | O | Outfits |
 | H | Get on or off your mount |
@@ -45,7 +46,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | T | Torch |
 | Q, F, wheel | Turn and zoom the camera |
 
-A standard gamepad also works. Hold the left shoulder button and press a face button to use a skill. Press the right stick to ride and the right trigger to call your companion.
+A standard gamepad also works. Hold the left shoulder button and press a face button to use a skill; left and right shoulder together swap the set. Press the right stick to ride and the right trigger to call your companion.
 
 ## Levels, classes and skills
 
@@ -53,17 +54,49 @@ Defeating creatures, gathering, crafting and finishing journal pages all give ex
 
 Choose a class when you make a hero, or later on the **Skills** page. The first one is free at any level. Changing it later costs 5 lumen shards at the Heartstone, and all your points come back.
 
-| Class | Plays as | Skills |
+| Class | Plays as | Three branches | Evolves into (level 15) | Then (level 28) |
+| --- | --- | --- | --- | --- |
+| Warden | Front line | Shield, Weight, Heart | Earthwarden or Oathblade | Mountain Lord or Dawn Executor |
+| Strider | Hunter | Bow, Thorns, Wind | Galewalker or Stormstalker | Sky Dancer or Thunder Hunter |
+| Kindler | Aether mage | Fire, Frost, Spark | Pyre Sage or Frostbinder | Ash Sovereign or Winter's Voice |
+| Mender | Healer | Mending, Radiance, Garden | Lightbringer or Tidecaller | Saint of Morning or Voice of the Deep |
+| Wayfarer (no class) | A bit of everything | Tricks, Wilds, The Road | Wildwalker or Stargazer | Beast Sage or Star Wanderer |
+
+Every class has a tree of 24 skills, 120 in all. Most have five levels.
+
+- **Level 1 to 5**: each level hits harder. From level 3 a skill also changes the land around it, and at level 5 it takes its full form, larger and with something new.
+- **Evolution**: at level 15, with eight skill levels learned, choose one of two paths. It brings a new look, new strength, three skill points and six more skills. At level 28 you can master the path.
+- **Great spirits**: each path can call one giant spirit that fights for you with its own moves and a finishing blow.
+- **Eight skills ready**: four on the keys and four more behind the swap key or button.
+- **Starting over** gives all points back. Your first class is free; changing or starting over later costs 5 lumen shards at the Heartstone.
+
+| Path | Great spirit | Skills of the path |
 | --- | --- | --- |
-| Warden | Front line | Shield Rush, Iron Vow, Stout Heart, Earthbreaker, Counterblow, Unbroken |
-| Strider | Hunter | Split Shot, Vault, Keen Eye, Thorn Snare, Fleetfoot, Arrowstorm |
-| Kindler | Aether mage | Ember Lance, Frost Bloom, Deep Well, Chain Spark, Kindling, Starfall |
-| Mender | Healer | Mending Light, Dawn Ray, Kind Hands, Sanctuary, Quiet Mind, Second Dawn |
-| Wayfarer (no class) | A bit of everything | Handful of Grit, Borrowed Shape, Forager, Waylight, Jack of All Trades, Wanderer's Echo |
+| Earthwarden | Old Barrow | Stone Skin, Spire Garden, Deep Footing, Falling Hill, Mountain Lord's Mantle |
+| Oathblade | Vesper | Drawn Breath, Twin Verdict, Kept Oath, Sever the Night, Executor's Calm |
+| Galewalker | Whitewake | Walking Storm, Feather Step, Updraft, Eye of the Storm, Weightless |
+| Stormstalker | Kuravel | Thunder Arrow, Storm Cage, Static Charge, Tempest, Thunder in the Blood |
+| Pyre Sage | Kilnback | Cinder Comet, Orbiting Embers, Ash to Ash, Small Sun, Crown of Ash |
+| Frostbinder | Rimewing | Ice Prison, Blizzard, Glass Hearts, The Long Silence, Voice of Winter |
+| Lightbringer | Opaline | Prism Aegis, Spears of Morning, Overflowing Grace, Cathedral of Light, Morning Without End |
+| Tidecaller | Brinefather | Breaking Wave, Geysers, Undertow, High Tide, Song of the Deep |
+| Wildwalker | Mossmane | Stampede, Wild Heart, Kinship, The Great Hunt, Beast Sage's Peace |
+| Stargazer | Astrael | Small Gravity, Seven Needles, Written Above, Nightfall, Far from Home |
 
-Skills open at levels 1, 3, 4, 6, 9 and 12, and each has three ranks. The last one also needs you to have defeated one shrine guardian. Four can be ready at once.
+What skills do to the world from level 3:
 
-Heroes saved before this update keep their level and get all the points for it.
+| Element | Effect |
+| --- | --- |
+| Fire | Burns grass and trees, and the ground keeps burning. Water and rain put it out |
+| Frost | Freezes water into a bridge you can walk on. Frozen creatures shatter |
+| Lightning | Jumps between everything wet, much stronger in rain |
+| Stone, stars | Break boulders and ore and leave you what was inside |
+| Water, growth, light | Put out fires, water crops, bring burnt ground back |
+| Wind, steel, beasts | Fan fires, clear poison clouds, cut grass and trees |
+
+Your own buildings are never harmed. Guardians grow a little stronger as you pass level 10.
+
+Heroes saved before this update keep their level and skills and get a few extra points (one for every three levels).
 
 ## The wider world
 
@@ -86,7 +119,7 @@ The nearest stair and well are marked on the map from the start, about 100 steps
 
 ## Gear you can see
 
-There are five slots: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your partner's screen.
+The bag has no slot limit, and neither do storage chests. There are five places to wear things: head, back, armor, weapon and charm. Everything except the charm shows on your hero, in the portrait and on your partner's screen.
 
 ## Pets
 
@@ -214,6 +247,7 @@ Open the same link. Touch controls appear by themselves.
 ## Good to know
 
 - Solo progress saves in the browser you play in. PC and phone keep separate solo saves; a shared world with the online save works on both.
+- If your device is set to show fewer animations (in Windows: Settings, Accessibility, Visual effects), the menu picture stands still.
 - After the first visit the game also works offline.
 - The whole game is in `index.html`; the `art-` files are the menu picture. There is nothing to install or build.
 - `coop-config.js` is optional. Leave it as it is unless you want to fix the database address for everyone who opens your page.
