@@ -56,7 +56,15 @@ A standard gamepad also works. Hold the left shoulder button and press a face bu
 
 ## Levels, classes and skills
 
-Defeating creatures, gathering, crafting and finishing journal pages all give experience. Each level gives one skill point and one attribute point, up to level 40. Lumen pages, found in ruin chests and carried by the shrine guardians, give an extra skill point each.
+Defeating creatures, gathering, crafting and finishing journal pages all give experience. Each level gives one skill point and one attribute point, up to level 50.
+
+**Reborn.** At level 50 you can go back to level 1 (Skills, then Reborn). You keep every skill, your evolution, unspent skill points and all gear. A part of what the levels gave you (health, aether, defense, damage, attribute points) stays for good: 10% the first time, 2% more every time after that. There is no limit to how often.
+
+When you are reborn, every guardian you have beaten stands again, in a shared world for everyone. For reborn heroes each one carries a rare piece with the sign **Reborn** (26 in all) and soul embers. Reborn gear has stats nothing else has, and its own enhancement in **Forge, Reborn gear**, up to +10, by an anvil or the Heartstone. At +1, +4, +7 and +10 it takes on new light and new powers.
+
+**Guardians are much stronger than the level they are meant for.** One suggested for level 10 has the power of level 50. The map, the guide and the bar on screen show both numbers. Pieces of their bodies come loose and strike where the ground is marked, and each has one named attack that hits harder.
+
+Lumen pages, found in ruin chests and carried by the shrine guardians, give an extra skill point each.
 
 Choose a class when you make a hero, or later on the **Skills** page. The first one is free at any level. Changing it later costs 5 lumen shards at the Heartstone, and all your points come back.
 
