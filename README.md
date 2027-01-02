@@ -11,7 +11,7 @@ The game used to be called Lumenwild. Upload these files to the same repository 
 ## Put it online with GitHub Pages
 
 1. Create a new repository and set it to **Public**.
-2. Choose **Add file**, then **Upload files**. Drag in all 16 files from this folder, not the folder itself and not the zip. The six that start with `art-` are the picture on the menu. Then choose **Commit changes**.
+2. Choose **Add file**, then **Upload files**. Drag in all 26 files from this folder, not the folder itself and not the zip. The sixteen that start with `key-` are the picture on the menu, for wide and for tall screens. If you update an older upload, you can delete the old files that start with `art-`, and `key-w-sky.jpg` and `key-t-sky.jpg`. Then choose **Commit changes**.
 3. Open **Settings**, then **Pages**. Under **Branch** pick `main` and `/ (root)`, then choose **Save**.
 4. Wait a minute or two and refresh. The page shows your link: `https://YOUR-NAME.github.io/YOUR-REPOSITORY/`
 
@@ -36,6 +36,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | E | Gather, open, use. Hold to chop or mine |
 | R | Lumen Burst when the gauge is full |
 | Y | Rage Armor when the red gauge is full (opens with the Withering's lord) |
+| F2 | Frame rate monitor on or off |
 | Hold attack | With a long blade: gather power, let go to strike |
 | 1 to 6 | Quick slots |
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
@@ -76,12 +77,14 @@ Choose a class when you make a hero, or later on the **Skills** page. The first 
 | Mender | Healer | Mending, Radiance, Garden | Lightbringer or Tidecaller | Saint of Morning or Voice of the Deep |
 | Mistblade (locked at first) | Twin blades | Edges, Fog, Doubles | Shadecaller or Whitegale | Host of None or Silent Tempest |
 | Voidblade (locked at first) | Long blade | The Draw, Rifts, Hollow | Riftwalker or Nightwell | Edge of the World or Hollow Star |
+| Swordsman (locked at first) | Sword and black force | The Stroke, Black Force, The Brand | Ravenblade or Blackforger | The One Stroke or Lord of the Unlit |
 | Wayfarer (no class) | A bit of everything | Tricks, Wilds, The Road | Wildwalker or Stargazer | Beast Sage or Star Wanderer |
 
 **Mistblade and Voidblade** open once the lord of the Withering has fallen (it comes on every seventh day). Until then they stand in every class menu with a padlock: you can watch them fight and read their skills, but not choose them. The fall is remembered by the world and by your device, so it has to happen only once, and everyone who plays in that world gets it.
 
 - The **Mistblade** carries two pale blades. Every fifth cut reaches all around, pale doubles of the hero strike along with it, and most of its skills make it untouchable for a moment.
 - The **Voidblade** carries a blade longer than the hero. Keep the attack button or the skill button pressed to gather power in three steps, let go to strike. A full charge cuts the picture itself.
+- The **Swordsman** carries one sword and three black forces: coal flame, dead frost and black bolts. Use different skills one after another to build a **chain** of up to six links. Every link adds damage, and the sixth strikes all around. Creatures that carry his **brand** take more damage from him. How his path opens is told by the Black Hour (see below).
 - Both come with their own weapons (four each, made at the forge), their own outfit, and two new elements, Mist and Void, that act on the land like the others.
 
 Every class has a tree of 24 skills, 168 in all. Most have five levels.
@@ -228,6 +231,22 @@ Open the build menu with **B**, or the house button on a phone. Walls and posts 
 - Inside, the storeys above you are hidden so you can see the room.
 - A piece that carries something cannot be taken down first. If creatures break it, what it carried comes down.
 - Creatures and hunters use your stairs. Close the door.
+
+## The Black Hour
+
+From the third day on, every few nights at about half past eight, a ring of black swords stands somewhere on the island until morning. The map shows where. Step inside and it closes: three waves of ink shades, then **Corvane, the Black Stroke**. He is about fifteen levels stronger than you, so bring food and a good weapon. He drops the sword *Black stroke*.
+
+After the first ring that somebody entered, won or not, the game tells you what opens the class **Swordsman**. Three marks:
+
+1. Defeat Corvane in the Black Ring.
+2. Defeat 25 creatures at night with a sword in hand.
+3. Land 20 hits in a row without a pause.
+
+Your progress is under **Skills**, **Change class**, **Swordsman**. In a shared world the marks count for everyone together. Once open, the class stays open on that device and in that world.
+
+## Is it running smoothly?
+
+**Settings**, **Frame rate monitor** (or F2): *Small* shows pictures per second and one word, *Full* adds a graph of the last three seconds, the slowest pictures, stutters in the last minute, how long the game and the drawing take, and the delay to friends. When something is slow it says what most likely causes it and what to change. Tap it to switch between small and full.
 
 ## The Withering
 
@@ -494,7 +513,7 @@ Solo progress stays in the browser it was made in. To carry on somewhere else, f
 - If your device is set to show fewer animations (in Windows: Settings, Accessibility, Visual effects), the menu picture stands still.
 - After the first visit the game also works offline.
 - If the graphics card is reset while you play, for example on a phone that runs short of memory, the picture comes back by itself and nothing is lost.
-- The whole game is in `index.html`; the `art-` files are the menu picture. There is nothing to install or build.
+- The whole game is in `index.html`; the `key-` files are the menu picture. There is nothing to install or build.
 - `LICENSE.txt` is the license. GitHub shows it on the page of the repository.
 - `coop-config.js` is optional. Leave it as it is unless you want to fix the database address for everyone who opens your page.
 

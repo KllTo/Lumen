@@ -2,7 +2,7 @@
    Offline support. Always asks the network first, so a new upload shows up straight away;
    the saved copy is only used when there is no connection. */
 const CACHE = 'moonlit-caravan-offline';
-const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './art-sky.jpg', './art-moon.webp', './art-far.webp', './art-caravan.webp', './art-guide.webp', './art-birds.webp', './LICENSE.txt'];
+const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './key-mist1.webp', './key-mist2.webp', './key-w-sky.webp', './key-w-foes.webp', './key-w-bolt1.webp', './key-w-bolt2.webp', './key-w-rage.webp', './key-w-back.webp', './key-w-front.webp', './key-t-sky.webp', './key-t-foes.webp', './key-t-bolt1.webp', './key-t-bolt2.webp', './key-t-rage.webp', './key-t-back.webp', './key-t-front.webp', './LICENSE.txt'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => c.add(new Request(f, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.delete('lumenwild-offline').then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
