@@ -1,5 +1,7 @@
 # Moonlit Caravan
 
+**Game design: KllTo**
+
 An open-world survival action RPG that runs in the browser, alone or with up to four friends online. Gather, craft, build a house, keep hunger, thirst and cold at bay, and fight monsters in real time through a full day and night cycle.
 
 ![Moonlit Caravan](preview.jpg)
@@ -9,7 +11,7 @@ The game used to be called Lumenwild. Upload these files to the same repository 
 ## Put it online with GitHub Pages
 
 1. Create a new repository and set it to **Public**.
-2. Choose **Add file**, then **Upload files**. Drag in all 15 files from this folder, not the folder itself and not the zip. The six that start with `art-` are the picture on the menu. Then choose **Commit changes**.
+2. Choose **Add file**, then **Upload files**. Drag in all 16 files from this folder, not the folder itself and not the zip. The six that start with `art-` are the picture on the menu. Then choose **Commit changes**.
 3. Open **Settings**, then **Pages**. Under **Branch** pick `main` and `/ (root)`, then choose **Save**.
 4. Wait a minute or two and refresh. The page shows your link: `https://YOUR-NAME.github.io/YOUR-REPOSITORY/`
 
@@ -485,4 +487,13 @@ Solo progress stays in the browser it was made in. To carry on somewhere else, f
 - After the first visit the game also works offline.
 - If the graphics card is reset while you play, for example on a phone that runs short of memory, the picture comes back by itself and nothing is lost.
 - The whole game is in `index.html`; the `art-` files are the menu picture. There is nothing to install or build.
+- `LICENSE.txt` is the license. GitHub shows it on the page of the repository.
 - `coop-config.js` is optional. Leave it as it is unless you want to fix the database address for everyone who opens your page.
+
+## License
+
+Copyright (c) 2026-2027 KllTo. All rights reserved. Game design: KllTo.
+
+You may play the game for free here and share screenshots, videos and streams of your own play if you name Moonlit Caravan and KllTo. Copying it, putting it online elsewhere, selling it, changing it or using parts of it in another work needs written permission from KllTo. The full text, in English and Vietnamese, is in [LICENSE.txt](LICENSE.txt). In the game it is on the title screen and under **Settings**.
+
+*Trò chơi do KllTo thiết kế. Mọi quyền được bảo lưu. Giấy phép đầy đủ bằng tiếng Việt nằm trong [LICENSE.txt](LICENSE.txt).*

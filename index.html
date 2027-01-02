@@ -1,8 +1,11 @@
 <!DOCTYPE html>
+<!-- Moonlit Caravan. Game design: KllTo. Copyright (c) 2026-2027 KllTo. All rights reserved. The license is in LICENSE.txt. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Moonlit Caravan</title>
+<meta name="author" content="KllTo">
+<meta name="copyright" content="Copyright (c) 2026-2027 KllTo. All rights reserved.">
 <meta name="description" content="An open-world survival action RPG in your browser: explore an island with sky and cave layers, tame mounts and companions, craft, build and fight twelve guardians through day and night, grow through large skill trees and evolve your class, alone or with up to four friends online. Plays on PC and phone.">
 <meta property="og:title" content="Moonlit Caravan">
 <meta property="og:description" content="An open-world survival action RPG in your browser: explore an island with sky and cave layers, tame mounts and companions, craft, build and fight twelve guardians through day and night, grow through large skill trees and evolve your class, alone or with up to four friends online. Plays on PC and phone.">
@@ -165,6 +168,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--edge);outline-o
 </div>
 
 <style>
+#crd,#crs{font:500 13.5px/1.2 var(--f);white-space:nowrap}#crd u,#crs u{margin-left:6px;text-underline-offset:3px;text-decoration-thickness:1px}#crd{position:fixed;left:50%;bottom:calc(21px + var(--safeB));transform:translateX(-50%);padding:5px 12px;color:#2b2d33}#crd:hover,#crd:focus-visible{color:#6d2426}#title.tl #crd{display:none}#crs{display:block;margin:14px 0 0;padding:8px 0;color:var(--dim)}#crs:hover,#crs:focus-visible{color:var(--ink)}@media(max-width:600px){#crd{bottom:auto;top:calc(68px + var(--safeT));left:auto;right:calc(18px + var(--safeR));transform:none;padding:8px 12px}}@media(orientation:landscape) and (max-height:480px){#crd{bottom:auto;top:calc(21px + var(--safeT));padding:8px 12px}}@media(orientation:landscape) and (max-height:480px) and (max-width:780px){#title nav.mn button:not(#t1) small{display:none}}
+#lic{background:#1d2426;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(660px,calc(100vw - 24px));max-height:calc(100dvh - 24px - var(--safeB));display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:10px;padding:20px 24px 18px;pointer-events:auto;z-index:60}#lic h2{margin:0;font:700 30px/1.05 "Cormorant SC",Georgia,serif}#lic .by{margin:0;font-size:15.5px;line-height:1.45;color:#c2c1b4}#lic .by b{font-weight:600;color:var(--ink)}#lic .tx{overflow-y:auto;padding:2px 12px 4px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5;color:#c2c1b4;user-select:text;-webkit-user-select:text;touch-action:pan-y}#lic h3{margin:14px 0 3px;font:600 16px/1.3 var(--f);color:var(--ink)}#lic .tx p{margin:0}#lic .tx p.dim{margin-top:14px}#lic ul{margin:0;padding-left:18px}#lic li{margin:2px 0}#lic .bt{justify-self:start;margin:2px 0 0}@media(max-height:430px){#lic{padding:12px 18px;gap:6px}#lic h2{font-size:24px}}
 #title{position:fixed;inset:0;display:grid;justify-items:center;overflow-y:auto}
 #title.tl{align-content:stretch;align-items:center;grid-auto-rows:minmax(min-content,1fr);background:#15191c9c;padding:20px calc(16px + var(--safeR)) calc(20px + var(--safeB)) calc(16px + var(--safeL))}
 #mk{width:min(920px,100%);padding:18px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px}#mk canvas{filter:saturate(.78);width:200px;height:200px;image-rendering:pixelated;background:radial-gradient(closest-side,#59686480,#0000)}#mk h3{margin:0 0 5px;font:600 15px var(--f);color:var(--dim)}#mk .sws{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}#mk .sws button{width:44px;height:36px;border:2px solid #0000;box-shadow:0 0 0 1px #0009}#mk .sws button.on{border-color:var(--ink);box-shadow:0 0 0 1px #0009}#mk .sws .tx{width:auto;padding:0 12px;background:var(--row);font-size:15px}#mk .sws .tx.on{background:var(--sel)}#mk .look{display:flex;flex-direction:column;align-items:center;gap:6px}#mk .look .bust{order:-1;width:176px;height:176px;background:var(--row);box-shadow:0 0 0 1px #0009;filter:saturate(.86)}@media(max-width:700px){#mk .look{flex-direction:row;justify-content:center}#mk .look canvas{width:150px;height:150px}#mk .look .bust{order:0;width:130px;height:130px}}.lk{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 22px}.lk .wide{grid-column:1/-1}.lk h3{margin:0 0 5px;font:600 15px var(--f);color:var(--dim)}.lk .sws{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.lk .sws button,#mk .lk .sws button{width:36px;height:32px;border:2px solid #0000;box-shadow:0 0 0 1px #0009}.lk .sws button.on{border-color:var(--ink)}.lk .sws .tx,#mk .lk .sws .tx{width:auto;padding:0 10px;background:var(--row);font-size:14.5px}.lk .sws .tx.on{background:var(--sel)}.rdy{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.rdy button{width:58px;height:58px;padding:0;background:var(--row);border:2px solid #0000;box-shadow:0 0 0 1px #0009;overflow:hidden}.rdy button.on{border-color:var(--ink)}.rdy img{width:54px;height:54px;display:block;image-rendering:pixelated;filter:saturate(.86)}.rdy .any{width:auto;padding:0 12px;font-size:14.5px}#pb{position:absolute;left:calc(280px + var(--safeL));bottom:calc(70px + var(--safeB));display:flex;gap:8px}.pch{position:relative;width:52px;height:52px;pointer-events:auto;background:#1d2325c9;box-shadow:0 0 0 1px #c9c4b05c;overflow:visible;touch-action:none}.pch[hidden]{display:none}.pch img{position:absolute;inset:2px;width:48px;height:48px;object-fit:contain;image-rendering:pixelated;filter:saturate(.86)}.pch::after{content:"";position:absolute;inset:0;background:conic-gradient(#0b0e0f96 var(--cd,0%),#0000 0)}.pch.on{background:#4a5b54e6;box-shadow:0 0 0 1px #c9c4b0}.pch b{position:absolute;inset:0;display:grid;place-items:center;z-index:1;font-weight:600;font-size:19px;text-shadow:0 0 3px #000,0 1px 3px #000}.pch kbd{position:absolute;right:-4px;top:-7px;z-index:2;font:600 12px/16px var(--f);padding:0 5px;background:#1d2325;box-shadow:0 0 0 1px #c9c4b05c;color:var(--dim)}.touch .pch kbd{display:none}.touch #pb{left:calc(166px + var(--safeL));bottom:calc(24px + var(--safeB));flex-direction:column}.bd #pb{display:none}@media(orientation:portrait){.touch #pb{left:calc(26px + var(--safeL));bottom:calc(166px + var(--safeB));flex-direction:row}}.det .xpl{flex:none}@media(max-width:760px),(max-height:480px){.det .pp.pp,.det .pp.pp img{width:88px;height:88px}}.pp{flex:none;align-self:center;width:132px;height:132px;background:radial-gradient(closest-side,#59686480,#0000)}.pp img{width:132px;height:132px;object-fit:contain;image-rendering:pixelated;filter:saturate(.86)}.pp.no img,.fc.pt.no img{filter:saturate(.35) brightness(.72)}.fc.pt img{image-rendering:pixelated;object-fit:contain}.bn{display:flex;justify-content:space-between;align-items:center}.det small.dim,.wd p.dim{color:var(--dim);font-size:14px;line-height:1.3}.wd p.dim{margin:-3px 0 9px}.det kbd{padding:0 5px;box-shadow:0 0 0 1px #c9c4b05c}#mk .mkb{position:sticky;bottom:-20px;z-index:3;margin:14px -18px -18px 0;padding:12px 18px calc(14px + var(--safeB)) 0;background:linear-gradient(#1d232500,#1d2325 26%)}#mk .look{position:sticky;top:0;align-self:start}@media(max-width:700px){#mk .look{z-index:3;margin:-18px -18px 0;padding:12px 18px 8px;background:linear-gradient(#1d2325 82%,#1d232500);width:auto!important}#mk .look canvas{width:120px;height:120px}#mk .look .bust{width:112px;height:112px}#mk .mkb{margin:14px -18px -18px;padding-left:18px}}.lkd{margin:12px 0 4px;background:#1d232566;box-shadow:0 0 0 1px #0006}.lkd summary{padding:10px 12px;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px}.lkd summary small{font-weight:400;color:var(--dim)}.lkd .lk{padding:4px 12px 6px}#mk input{width:100%;height:42px;padding:0 11px;background:var(--in);border:1px solid var(--line);font-size:16px;user-select:text;-webkit-user-select:text}
@@ -10061,6 +10066,55 @@ Object.assign(UI, {
   /* called every frame */
   mapFrame(dt) { this.guideArrow(); this.mapStep(this.tab === 'map' ? 6 : 2.5); this.mapTrack(dt); this.mT = (this.mT || 0) - dt; if (this.mT <= 0) { this.mT = .1; this.mini(); } if (this.tab === 'map' && this.mapDraw) { this.dT = (this.dT || 0) - dt; if (this.dT <= 0) { this.mapDraw(.033 - this.dT); this.dT = .033; } } }
 });
+</script>
+<script>
+/* ==== credit.js ==== */
+/* Moonlit Caravan - who made the game and what others may do with it.
+   The license is written here once: the game shows it, and the package takes its LICENSE.txt from the same words. */
+const LICENSE = {
+  who: 'KllTo', years: '2026-2027',
+  en: {
+    h: 'Moonlit Caravan License', c: 'Copyright (c) 2026-2027 KllTo. All rights reserved.', d: 'Game design: KllTo',
+    s: [
+      ['What this covers', ['"The Game" means Moonlit Caravan: its code, pictures, characters, creatures, music, sounds, texts, name and logo.']],
+      ['You may', ['play the Game for free where it is online with KllTo\'s permission, alone or with friends;', 'keep the copy your browser or phone stores so that the Game also runs offline;', 'share screenshots, videos and streams of your own play, if you name Moonlit Caravan and KllTo.']],
+      ['Without written permission from KllTo you may not', ['copy the Game or parts of it, or put it online anywhere else;', 'sell or rent it, or earn money with a copy of it;', 'change it, or use its code, pictures or music in another work;', 'remove this license or the name KllTo, or say that you made the Game.']],
+      ['On GitHub', ['If the Game is in a public GitHub repository, GitHub\'s own terms let other GitHub users view and fork it on GitHub. This license gives no rights beyond that.']],
+      ['Work by others', ['The fonts Cormorant SC, Jost and Barlow are loaded from Google Fonts. They belong to their authors and are under the SIL Open Font License 1.1. Online play can use PeerJS and Firebase, which belong to their owners.']],
+      ['No warranty', ['The Game comes as it is, without any warranty. As far as the law allows, KllTo is not liable for damage that comes from using it.']],
+      ['Permission', ['To ask for anything that is not allowed here, write to KllTo through the page where the Game is offered.']],
+    ],
+  },
+  vi: {
+    h: 'Giấy phép Moonlit Caravan', c: 'Bản quyền (c) 2026-2027 KllTo. Mọi quyền được bảo lưu.', d: 'Thiết kế trò chơi: KllTo',
+    s: [
+      ['Phạm vi', ['"Trò chơi" là Moonlit Caravan, gồm mã nguồn, hình ảnh, nhân vật, quái vật, nhạc, âm thanh, lời văn, tên và logo.']],
+      ['Bạn được phép', ['chơi miễn phí ở nơi trò chơi được đăng với sự đồng ý của KllTo, một mình hoặc cùng bạn bè;', 'giữ bản mà trình duyệt hoặc điện thoại tự lưu để chơi khi không có mạng;', 'chia sẻ ảnh chụp, video và buổi phát trực tiếp về lượt chơi của mình, miễn là ghi tên Moonlit Caravan và KllTo.']],
+      ['Nếu không có sự đồng ý bằng văn bản của KllTo, bạn không được', ['sao chép toàn bộ hay một phần trò chơi, hoặc đăng lại ở nơi khác;', 'bán, cho thuê hoặc kiếm tiền từ một bản sao của trò chơi;', 'sửa đổi trò chơi, hoặc dùng mã nguồn, hình ảnh hay nhạc của trò chơi trong tác phẩm khác;', 'xóa giấy phép này hay tên KllTo, hoặc nhận mình là người làm ra trò chơi.']],
+      ['Trên GitHub', ['Nếu trò chơi nằm trong một kho GitHub công khai, điều khoản của GitHub cho phép người dùng GitHub khác xem và fork trên GitHub. Giấy phép này không cho thêm quyền nào khác.']],
+      ['Phần của người khác', ['Các phông chữ Cormorant SC, Jost và Barlow được tải từ Google Fonts, thuộc về tác giả của chúng và theo giấy phép SIL Open Font License 1.1. Chơi trực tuyến có thể dùng PeerJS và Firebase, thuộc về chủ sở hữu của các dịch vụ đó.']],
+      ['Không bảo hành', ['Trò chơi được cung cấp nguyên trạng, không có bất kỳ bảo hành nào. Trong phạm vi pháp luật cho phép, KllTo không chịu trách nhiệm về thiệt hại phát sinh từ việc sử dụng trò chơi.']],
+      ['Xin phép', ['Muốn làm điều gì chưa được cho phép ở đây, hãy liên hệ KllTo qua trang đăng trò chơi.']],
+    ],
+  },
+  same: { en: 'If the English and Vietnamese texts differ, the English text applies.', vi: 'Nếu bản tiếng Anh và bản tiếng Việt khác nhau, bản tiếng Anh được áp dụng.' },
+};
+function licenseText() {
+  const wrap = (s, a, b) => { const out = []; let l = a; for (const w of s.split(' ')) { if ((l + w).length > 78 && l.trim()) { out.push(l.trimEnd()); l = b; } l += w + ' '; } out.push(l.trimEnd()); return out.join('\n'); };
+  const one = L => [L.h, '', L.c, L.d, ...L.s.flatMap(([h, r], i) => ['', `${i + 1}. ${h}${r.length > 1 ? ':' : ''}`, ...r.map(t => (r.length > 1 ? wrap(t, '   - ', '     ') : wrap(t, '   ', '   ')))])].join('\n');
+  return `${one(LICENSE.en)}\n\n${wrap(LICENSE.same.en, '', '')}\n\n${'-'.repeat(78)}\n\n${one(LICENSE.vi)}\n\n${wrap(LICENSE.same.vi, '', '')}\n`;
+}
+/* ---- shown in the game */
+Object.assign(UI, {
+  credit() {
+    if ($('#lic')) return; const L = LICENSE[LANG] || LICENSE.en, from = document.activeElement, e = document.createElement('div'); e.id = 'lic'; e.className = 'pn'; e.dataset.raw = '1'; e.setAttribute('role', 'dialog'); e.setAttribute('aria-modal', 'true'); e.setAttribute('aria-labelledby', 'lich');
+    e.innerHTML = `<h2 id="lich">${esc(L.h)}</h2><p class="by"><b>${esc(L.d)}</b><br>${esc(L.c.replace('(c)', '\u00a9'))}</p><div class="tx" tabindex="0">${L.s.map(([h, r]) => `<h3>${esc(h)}</h3>${r.length > 1 ? `<ul>${r.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : `<p>${esc(r[0])}</p>`}`).join('')}<p class="dim">${esc(LICENSE.same[LANG] || LICENSE.same.en)}</p></div><button class="bt" id="licx">${LANG === 'vi' ? 'Đóng' : 'Close'}</button>`;
+    document.body.append(e); const key = k => { k.stopImmediatePropagation(); if (k.code === 'Escape') { k.preventDefault(); shut(); } else if (k.code === 'Tab') { k.preventDefault(); (document.activeElement === $('#licx') ? e.querySelector('.tx') : $('#licx')).focus(); } }, shut = () => { removeEventListener('keydown', key, true); e.remove(); SFX.play('uib'); if (from && from.isConnected) from.focus(); }; addEventListener('keydown', key, true); $('#licx').onclick = shut; $('#licx').focus();
+  },
+  creditLine() { const b = document.createElement('button'); b.id = 'crd'; b.dataset.raw = '1'; b.innerHTML = `\u00a9 ${LICENSE.years.replace('-', '\u2013')} ${LICENSE.who} <u>${LANG === 'vi' ? 'Giấy phép' : 'License'}</u>`; b.onclick = () => { SFX.init(); SFX.play('ui'); this.credit(); }; return b; },
+});
+{ const t0 = UI.title; UI.title = function (on) { const r = t0.call(this, on); if (on) $('#title').append(this.creditLine()); return r; };
+  const s0 = UI.r_settings; UI.r_settings = function (pn) { const r = s0.call(this, pn), d = pn.querySelector('.det'); if (d) { const b = this.creditLine(); b.id = 'crs'; d.append(b); } return r; }; }
 </script>
 <script>
 /* ==== main.js ==== */

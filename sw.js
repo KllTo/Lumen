@@ -1,7 +1,8 @@
-/* Moonlit Caravan offline support. Always asks the network first, so a new upload shows up straight away;
+/* Moonlit Caravan. Copyright (c) 2026-2027 KllTo. All rights reserved. See LICENSE.txt.
+   Offline support. Always asks the network first, so a new upload shows up straight away;
    the saved copy is only used when there is no connection. */
 const CACHE = 'moonlit-caravan-offline';
-const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './art-sky.jpg', './art-moon.webp', './art-far.webp', './art-caravan.webp', './art-guide.webp', './art-birds.webp'];
+const FILES = ['./', './index.html', './coop-config.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './art-sky.jpg', './art-moon.webp', './art-far.webp', './art-caravan.webp', './art-guide.webp', './art-birds.webp', './LICENSE.txt'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => Promise.all(FILES.map(f => c.add(new Request(f, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.delete('lumenwild-offline').then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

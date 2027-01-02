@@ -1,0 +1,89 @@
+Moonlit Caravan License
+
+Copyright (c) 2026-2027 KllTo. All rights reserved.
+Game design: KllTo
+
+1. What this covers
+   "The Game" means Moonlit Caravan: its code, pictures, characters,
+   creatures, music, sounds, texts, name and logo.
+
+2. You may:
+   - play the Game for free where it is online with KllTo's permission, alone
+     or with friends;
+   - keep the copy your browser or phone stores so that the Game also runs
+     offline;
+   - share screenshots, videos and streams of your own play, if you name
+     Moonlit Caravan and KllTo.
+
+3. Without written permission from KllTo you may not:
+   - copy the Game or parts of it, or put it online anywhere else;
+   - sell or rent it, or earn money with a copy of it;
+   - change it, or use its code, pictures or music in another work;
+   - remove this license or the name KllTo, or say that you made the Game.
+
+4. On GitHub
+   If the Game is in a public GitHub repository, GitHub's own terms let other
+   GitHub users view and fork it on GitHub. This license gives no rights
+   beyond that.
+
+5. Work by others
+   The fonts Cormorant SC, Jost and Barlow are loaded from Google Fonts. They
+   belong to their authors and are under the SIL Open Font License 1.1. Online
+   play can use PeerJS and Firebase, which belong to their owners.
+
+6. No warranty
+   The Game comes as it is, without any warranty. As far as the law allows,
+   KllTo is not liable for damage that comes from using it.
+
+7. Permission
+   To ask for anything that is not allowed here, write to KllTo through the
+   page where the Game is offered.
+
+If the English and Vietnamese texts differ, the English text applies.
+
+------------------------------------------------------------------------------
+
+Giấy phép Moonlit Caravan
+
+Bản quyền (c) 2026-2027 KllTo. Mọi quyền được bảo lưu.
+Thiết kế trò chơi: KllTo
+
+1. Phạm vi
+   "Trò chơi" là Moonlit Caravan, gồm mã nguồn, hình ảnh, nhân vật, quái vật,
+   nhạc, âm thanh, lời văn, tên và logo.
+
+2. Bạn được phép:
+   - chơi miễn phí ở nơi trò chơi được đăng với sự đồng ý của KllTo, một mình
+     hoặc cùng bạn bè;
+   - giữ bản mà trình duyệt hoặc điện thoại tự lưu để chơi khi không có mạng;
+   - chia sẻ ảnh chụp, video và buổi phát trực tiếp về lượt chơi của mình,
+     miễn là ghi tên Moonlit Caravan và KllTo.
+
+3. Nếu không có sự đồng ý bằng văn bản của KllTo, bạn không được:
+   - sao chép toàn bộ hay một phần trò chơi, hoặc đăng lại ở nơi khác;
+   - bán, cho thuê hoặc kiếm tiền từ một bản sao của trò chơi;
+   - sửa đổi trò chơi, hoặc dùng mã nguồn, hình ảnh hay nhạc của trò chơi
+     trong tác phẩm khác;
+   - xóa giấy phép này hay tên KllTo, hoặc nhận mình là người làm ra trò chơi.
+
+4. Trên GitHub
+   Nếu trò chơi nằm trong một kho GitHub công khai, điều khoản của GitHub cho
+   phép người dùng GitHub khác xem và fork trên GitHub. Giấy phép này không
+   cho thêm quyền nào khác.
+
+5. Phần của người khác
+   Các phông chữ Cormorant SC, Jost và Barlow được tải từ Google Fonts, thuộc
+   về tác giả của chúng và theo giấy phép SIL Open Font License 1.1. Chơi trực
+   tuyến có thể dùng PeerJS và Firebase, thuộc về chủ sở hữu của các dịch vụ
+   đó.
+
+6. Không bảo hành
+   Trò chơi được cung cấp nguyên trạng, không có bất kỳ bảo hành nào. Trong
+   phạm vi pháp luật cho phép, KllTo không chịu trách nhiệm về thiệt hại phát
+   sinh từ việc sử dụng trò chơi.
+
+7. Xin phép
+   Muốn làm điều gì chưa được cho phép ở đây, hãy liên hệ KllTo qua trang đăng
+   trò chơi.
+
+Nếu bản tiếng Anh và bản tiếng Việt khác nhau, bản tiếng Anh được áp dụng.
