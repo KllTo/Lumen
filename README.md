@@ -33,6 +33,8 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | C under water | Swim down. Shift and Space or Shift and C are faster |
 | E | Gather, open, use. Hold to chop or mine |
 | R | Lumen Burst when the gauge is full |
+| Y | Rage Armor when the red gauge is full (opens with the Withering's lord) |
+| Hold attack | With a long blade: gather power, let go to strike |
 | 1 to 6 | Quick slots |
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
 | Page Up, Page Down | While building: the storey above or below |
@@ -62,13 +64,21 @@ Choose a class when you make a hero, or later on the **Skills** page. The first 
 | Strider | Hunter | Bow, Thorns, Wind | Galewalker or Stormstalker | Sky Dancer or Thunder Hunter |
 | Kindler | Aether mage | Fire, Frost, Spark | Pyre Sage or Frostbinder | Ash Sovereign or Winter's Voice |
 | Mender | Healer | Mending, Radiance, Garden | Lightbringer or Tidecaller | Saint of Morning or Voice of the Deep |
+| Mistblade (locked at first) | Twin blades | Edges, Fog, Doubles | Shadecaller or Whitegale | Host of None or Silent Tempest |
+| Voidblade (locked at first) | Long blade | The Draw, Rifts, Hollow | Riftwalker or Nightwell | Edge of the World or Hollow Star |
 | Wayfarer (no class) | A bit of everything | Tricks, Wilds, The Road | Wildwalker or Stargazer | Beast Sage or Star Wanderer |
 
-Every class has a tree of 24 skills, 120 in all. Most have five levels.
+**Mistblade and Voidblade** open once the lord of the Withering has fallen (it comes on every seventh day). Until then they stand in every class menu with a padlock: you can watch them fight and read their skills, but not choose them. The fall is remembered by the world and by your device, so it has to happen only once, and everyone who plays in that world gets it.
+
+- The **Mistblade** carries two pale blades. Every fifth cut reaches all around, pale doubles of the hero strike along with it, and most of its skills make it untouchable for a moment.
+- The **Voidblade** carries a blade longer than the hero. Keep the attack button or the skill button pressed to gather power in three steps, let go to strike. A full charge cuts the picture itself.
+- Both come with their own weapons (four each, made at the forge), their own outfit, and two new elements, Mist and Void, that act on the land like the others.
+
+Every class has a tree of 24 skills, 168 in all. Most have five levels.
 
 - **Level 1 to 5**: each level hits harder. Every skill acts on the land around it from the first level, much more from level 3, and at level 5 it takes its full form, larger and with something new.
 - **Evolution**: at level 15, with eight skill levels learned, choose one of two paths. It brings a new look, new strength, three skill points and six more skills. At level 28 you can master the path.
-- **Great spirits**: each path can call one giant spirit that fights for you with its own moves and a finishing blow.
+- **Great spirits**: each path of the first five classes can call one giant spirit that fights for you with its own moves and a finishing blow.
 - **Eight skills ready**: four on the keys and four more behind the swap key or button.
 - **Starting over** gives all points back. Your first class is free; changing or starting over later costs 5 lumen shards at the Heartstone.
 
@@ -106,6 +116,14 @@ Every class has a tree of 24 skills, 120 in all. Most have five levels.
 Your own buildings are never harmed. Guardians grow a little stronger as you pass level 10.
 
 Heroes saved before this update keep their level and skills and get a few extra points (one for every three levels).
+
+## Rage Armor
+
+Opens together with the two new classes, and works with every class. Blows you give and take fill a red gauge under your bars. When it is full, press **Y** (gamepad: LB and RT, touch: the flame button).
+
+For 22 seconds you wear black armor with a furnace for a heart: 35% more damage, 28% less damage taken, faster on your feet, and nothing makes you flinch. Your weapon becomes a burning double blade, and the four skill keys hold Tear, Skewer, Furnace Mouth and Ruin, which cost no aether. Every kill makes it last a little longer. Press the key again to let it go out in one last blow. It goes out in water.
+
+You can look at it at any time under **Skills**, **Rage Armor**.
 
 ## Weapons that change
 
