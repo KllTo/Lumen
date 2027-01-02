@@ -39,6 +39,7 @@ Open the link in Chrome, Edge or Firefox. Turn on hardware acceleration if the g
 | F2 | Frame rate monitor on or off |
 | Hold attack | With a long blade: gather power, let go to strike |
 | 1 to 6 | Quick slots |
+| 7 | Your single wing: rise, and press again to come down (opens with a lord of the Outer Realm) |
 | Tab, C, B, M, J | Satchel, craft, build, map, journal |
 | Page Up, Page Down | While building: the storey above or below |
 | Z, X, V, G | Your four skills |
@@ -244,6 +245,31 @@ After the first ring that somebody entered, won or not, the game tells you what 
 
 Your progress is under **Skills**, **Change class**, **Swordsman**. In a shared world the marks count for everyone together. Once open, the class stays open on that device and in that world.
 
+## The Outer Realm of Demons and Gods
+
+A land of its own in the bottom left corner of the world map, touching nothing else. The only way in is the **Sundered Gate** on the south-west coast of the island, and it opens at **level 40**.
+
+- The west is **the Radiant Choir**, home of the Host: ember seraphs, wheels of eyes, lancers, trumpet heralds, winged cherubs and the thrones.
+- The east is **the Burning Pit**, home of the Fallen: cinder imps, pit locusts, the Legion, goats of the high places, gate hounds and Behemoth.
+- Between them runs **the Severed Line**, where both sides gather and fight each other at every hour. You can walk into that battle, or wait for its end.
+- Each half has a lord in a court of its own. **Seraphiel, Saint of the Burning Throne** fights with nine blows taken from old hymns and visions, **Abaddon, Demon Lord of the Pit** with eight. Both come back three days after they fall.
+
+### Good and Evil
+
+- Bring down **Abaddon** and you are **Good**: you belong to the Host.
+- Bring down **Seraphiel** and you are **Evil**: you belong to the Fallen.
+- The creatures and the lord of your own side leave you alone, and you cannot hurt them. On your own half, health and aether come back by themselves.
+- The choice holds until you are **Reborn**. After that you may choose again.
+
+### Multiple Personalities
+
+The first choice wakes somebody else in you, and they have a wing. One, not two. It stays with you for good, also after a rebirth. Press **7**, or tap the wing on a phone.
+
+- **Angel Wing**: you rise straight up, and beams of light find the foes below by themselves. Press again for a dive at forty-five degrees. Where you land, trees, grass and flowers come back and you are healed.
+- **Demon Wing**: you rise in black smoke, and lightning strikes the foes below and sets the ground on fire. Press again to come down like a hammer: the blast turns everything within ten steps into a crater.
+
+A flight lasts nine seconds and is ready again 35 seconds later. Under **Skills**, **Multiple Personalities** you can read about both wings and hide yours while walking. In a shared world every player has a side of their own.
+
 ## Is it running smoothly?
 
 **Settings**, **Frame rate monitor** (or F2): *Small* shows pictures per second and one word, *Full* adds a graph of the last three seconds, the slowest pictures, stutters in the last minute, how long the game and the drawing take, and the delay to friends. When something is slow it says what most likely causes it and what to change. Tap it to switch between small and full.
@@ -425,7 +451,7 @@ A few quiet places hide traps. Each has three, and they move every three days. W
 
 ## The map
 
-Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves and the deep, and three for the ocean. The shape of the land is visible from the start; ground you have explored is in full color.
+Press **M**, or tap the corner map. It has one page each for the sky, the island, the caves, the deep and the Outer Realm, and three for the ocean. The shape of the land is visible from the start; ground you have explored is in full color.
 
 - Your position and the route you just walked are shown live. The list at the top left names everyone in the world, with distance and direction. Choose a name to follow that player.
 - In a shared world your friends are tracked at any distance, each in their own color. If one is not playing, a dashed circle marks where they were last seen.
